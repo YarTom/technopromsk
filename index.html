@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Технопро — аренда спецтехники в Москве и МО</title>
+  <meta name="description" content="Аренда строительной и спецтехники в Москве и Московской области от компании «Технопро»: КМУ, самосвалы, полноповоротные экскаваторы, экскаваторы-погрузчики и мини-экскаваторы." />
+  <link rel="icon" type="image/png" href="assets/logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap site-header__row">
+      <a href="#top" class="wordmark">
+        <img src="assets/logo.png" alt="Технопро" class="wordmark__logo" width="68" height="68" />
+        <span>ООО «Технопро»</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Разделы сайта">
+        <a href="#fleet">Автопарк</a>
+        <a href="#terms">Условия работы</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+
+      <div class="site-header__right">
+        <a href="tel:+79216097998" class="header-phone" data-config-phone-link>
+          <span data-config-phone>+7 (921) 609-79-98</span>
+        </a>
+        <a href="#contacts" class="button button--accent">Связаться</a>
+      </div>
+
+      <button class="menu-toggle" id="burgerBtn" type="button" aria-label="Открыть меню" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </div>
+
+    <div class="mobile-menu" id="mobileNav" hidden>
+      <a href="#fleet">Автопарк</a>
+      <a href="#terms">Условия работы</a>
+      <a href="#contacts">Контакты</a>
+      <a href="tel:+79216097998" class="mobile-menu__phone" data-config-phone-link>
+        <span data-config-phone>+7 (921) 609-79-98</span>
+      </a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero: светлый деловой первый экран с реальной фотографией -->
+    <section class="hero">
+      <div class="wrap hero__grid">
+        <div class="hero__text">
+          <p class="hero__place">Москва и Московская область</p>
+          <h1 class="hero__title">Аренда строительной и спецтехники в Москве</h1>
+          <p class="hero__lead">
+            Услуги аренды строительной и спецтехники в Москве и Московской области с навесным оборудованием — без затрат на покупку и обслуживание машин.
+          </p>
+          <div class="hero__actions">
+            <a href="#fleet" class="button button--accent button--lg">Выбрать технику</a>
+            <a href="tel:+79216097998" class="button button--quiet button--lg" data-config-phone-link>
+              Позвонить: <span data-config-phone>+7 (921) 609-79-98</span>
+            </a>
+          </div>
+        </div>
+
+        <figure class="hero__media hero__media--logo">
+          <img src="assets/logo.png" alt="Технопро — многогранность решений" />
+        </figure>
+      </div>
+    </section>
+
+    <!-- Единственный яркий акцент сайта: проезд тяжёлого гусеничного экскаватора -->
+    <section class="crossing" id="excavatorStrip" aria-label="Проезд гусеничного экскаватора по полосе">
+      <div class="crossing__stage" id="excavatorStage">
+        <canvas id="excavatorCanvas" class="crossing__canvas"></canvas>
+      </div>
+    </section>
+
+    <!-- Каталог автопарка -->
+    <section class="band" id="fleet">
+      <div class="wrap">
+        <div class="band__head">
+          <h2>Виды спецтехники</h2>
+        </div>
+
+        <div class="catalog" id="fleetGrid">
+          <article class="machine">
+            <div class="machine__photo">
+              <img src="assets/old/old-3.webp" alt="Экскаватор" loading="lazy" />
+            </div>
+            <div class="machine__body">
+              <div class="machine__top">
+                <h3>Полноповоротный экскаватор</h3>
+              </div>
+              <p class="machine__desc">Вращение на 360° для маневренной работы в ограниченных пространствах: котлованы, траншеи, карьеры и коммунальные объекты.</p>
+              <dl class="specs">
+                <div><dt>Задачи</dt><dd>строительные, карьерные</dd></div>
+                <div><dt>Навесное</dt><dd>ковши, гидромолоты, рыхлители, буры</dd></div>
+              </dl>
+            </div>
+          </article>
+
+          <article class="machine">
+            <div class="machine__photo machine__photo--contain">
+              <img src="assets/old/old-2.webp" alt="Экскаватор-погрузчик JCB" loading="lazy" />
+            </div>
+            <div class="machine__body">
+              <div class="machine__top">
+                <h3>Экскаватор-погрузчик</h3>
+              </div>
+              <p class="machine__desc">Погрузка сыпучих материалов, копка котлованов и траншей, планировка площадок и уборка территорий.</p>
+              <dl class="specs">
+                <div><dt>Назначение</dt><dd>ковш + фронтальный погрузчик</dd></div>
+                <div><dt>Навесное</dt><dd>гидромолот, грейфер, отвалы, щётка</dd></div>
+              </dl>
+            </div>
+          </article>
+
+          <article class="machine">
+            <div class="machine__photo machine__photo--contain">
+              <img src="assets/old/old-5.webp" alt="Кран-манипулятор (КМУ) FAW" loading="lazy" />
+            </div>
+            <div class="machine__body">
+              <div class="machine__top">
+                <h3>Кран-манипулятор (КМУ)</h3>
+              </div>
+              <p class="machine__desc">Перевозка и установка контейнеров, бытовок, промышленных станков и фундаментных блоков, доставка компактной техники.</p>
+              <dl class="specs">
+                <div><dt>Работы</dt><dd>перевозка, монтаж, эвакуация</dd></div>
+                <div><dt>Объекты</dt><dd>в том числе удалённые площадки</dd></div>
+              </dl>
+            </div>
+          </article>
+
+          <article class="machine">
+            <div class="machine__photo">
+              <img src="assets/old/old-4.webp" alt="Самосвал FAW J6P-420" loading="lazy" />
+            </div>
+            <div class="machine__body">
+              <div class="machine__top">
+                <h3>Самосвал</h3>
+              </div>
+              <p class="machine__desc">Применяется для перевозки сыпучих материалов при строительстве дорог и объектов.</p>
+              <dl class="specs">
+                <div><dt>Груз</dt><dd>сыпучие материалы</dd></div>
+                <div><dt>Направление</dt><dd>дорожные и строительные объекты</dd></div>
+              </dl>
+            </div>
+          </article>
+
+          <article class="machine">
+            <div class="machine__photo machine__photo--contain">
+              <img src="assets/old/old-1.webp" alt="Мини-экскаватор JCB" loading="lazy" />
+            </div>
+            <div class="machine__body">
+              <div class="machine__top">
+                <h3>Мини-экскаватор</h3>
+              </div>
+              <p class="machine__desc">Подходит для выполнения работ в ограниченных пространствах и небольших строительных проектов.</p>
+              <dl class="specs">
+                <div><dt>Формат</dt><dd>компактный</dd></div>
+                <div><dt>Условия</dt><dd>стеснённые площадки</dd></div>
+              </dl>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Условия работы -->
+    <section class="band band--white" id="terms">
+      <div class="wrap terms__layout">
+        <div class="terms__intro">
+          <h2>Преимущества аренды</h2>
+        </div>
+
+        <div class="terms__grid">
+          <div>
+            <h3>Экономия средств</h3>
+            <p>Вы не тратите средства на покупку и обслуживание машин, а получаете нужную технику на срок работ.</p>
+          </div>
+          <div>
+            <h3>Широкий выбор техники</h3>
+            <p>Спецтехника широкого назначения и навесное оборудование для разных видов строительных задач.</p>
+          </div>
+          <div>
+            <h3>Экономия времени</h3>
+            <p>Быстрое предоставление необходимой техники — можно приступить к работе без длительного ожидания.</p>
+          </div>
+        </div>
+
+        <ol class="sequence">
+          <li>
+            <strong>Заявка</strong>
+            <span>Звоните или описываете задачу в форме ниже: тип техники, адрес и примерные сроки.</span>
+          </li>
+          <li>
+            <strong>Расчёт смены</strong>
+            <span>Подбираем свободную машину, проверяем доступ к площадке и называем итоговую цену.</span>
+          </li>
+          <li>
+            <strong>Подача на объект</strong>
+            <span>Привозим технику в согласованное время — можно сразу начинать работу.</span>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Заявка -->
+    <!-- Контакты -->
+    <section class="band" id="contacts">
+      <div class="wrap contacts-block">
+        <div class="contacts-block__head">
+          <h2>Контакты</h2>
+          <p>Свяжитесь с нами по электронной почте или по телефону для получения подробной информации об услугах аренды строительной и специальной техники.</p>
+        </div>
+
+        <dl class="direct-contacts direct-contacts--row">
+          <div>
+            <dt>Телефон</dt>
+            <dd><a href="tel:+79216097998" data-config-phone-link><span data-config-phone>+7 (921) 609-79-98</span></a></dd>
+          </div>
+          <div>
+            <dt>Почта</dt>
+            <dd><a href="mailto:technopro.msk@yandex.ru">technopro.msk@yandex.ru</a></dd>
+          </div>
+          <div>
+            <dt>Адрес</dt>
+            <dd>125367, г. Москва, проезд Полесский, д. 16, стр. 1, пом. 36/1Ч (Покровское-Стрешнево)</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap site-footer__row">
+      <div class="site-footer__brand">
+        <img src="assets/logo.png" alt="Технопро" width="52" height="52" />
+        <strong>ООО «Технопро»</strong>
+        <span>Аренда строительной и спецтехники в Москве и Московской области</span>
+      </div>
+      <div class="site-footer__meta">
+        <a href="tel:+79216097998" data-config-phone-link><span data-config-phone>+7 (921) 609-79-98</span></a>
+        <a href="mailto:technopro.msk@yandex.ru">technopro.msk@yandex.ru</a>
+        <span>© 2026</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
