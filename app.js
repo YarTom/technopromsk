@@ -1,5 +1,5 @@
 const CONFIG = {
-  companyName: 'ООО «Технопро»',
+  companyName: 'ООО «ТЕХНОПРО»',
   email: 'technopro.msk@yandex.ru',
   phoneDisplay: '+7 (921) 609-79-98',   // со старого technopromsk.ru
   phoneHref: 'tel:+79216097998',
